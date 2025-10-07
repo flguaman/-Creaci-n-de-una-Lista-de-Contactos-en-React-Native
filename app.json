@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Mis Panas - Mis Contactos",
+    "slug": "mis-panas-mis-contactos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "backgroundColor": "#f7fff7"
+    },
+    "web": {
+      "backgroundColor": "#f7fff7"
+    }
+  }
+}
